@@ -1,4 +1,0 @@
-# 7.1 Sprint 1
-# 7.2 Sprint 2
-# 7.3 Sprint 3
-# BOM Sheet
