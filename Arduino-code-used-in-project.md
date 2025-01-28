@@ -1,7 +1,5 @@
 const int irSensor1 = 11; 
 
-const int irSensor2 = 12;
-
 void setup() 
 
 {
