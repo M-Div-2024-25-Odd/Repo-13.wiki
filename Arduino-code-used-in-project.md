@@ -24,8 +24,6 @@ void setup()
 
  pinMode(12,INPUT); //IR sensor near Blade
 
- pinMode(13,INPUT); //IR sensor near Conveyor belt
-
 }
 
 void loop() 
@@ -34,7 +32,6 @@ void loop()
 
  int sensor1Value = digitalRead(irSensor1);
 
- int sensor2Value = digitalRead(irSensor2);
 
  if (sensor1Value == LOW )
 
@@ -62,10 +59,6 @@ void loop()
 
  delay(100000);
 
- if(sensor2Value == LOW )
-
- {
-
   digitalWrite(4,LOW);
 
   digitalWrite(5,LOW);
@@ -81,7 +74,5 @@ void loop()
   digitalWrite(10,HIGH);
 
   digitalWrite(11,LOW);
-
- }
 
 }
